@@ -1,0 +1,60 @@
+- created_at: 2025-10-15 11:43:25.964913
+  last_used: null
+  memory_item:
+    content: Test content
+    description: Test description
+    title: Test Memory
+  source_query: Test query
+  source_query_embedding:
+  - 0.1
+  - 0.2
+  - 0.3
+  usage_count: 0
+- created_at: 2025-10-15 11:45:54.918058
+  last_used: null
+  memory_item:
+    content: Test content
+    description: Test description
+    title: Test Memory
+  source_query: Test query
+  source_query_embedding:
+  - 0.1
+  - 0.2
+  - 0.3
+  usage_count: 0
+- created_at: 2025-10-15 11:47:16.678739
+  last_used: null
+  memory_item:
+    content: Test content
+    description: Test description
+    title: Test Memory
+  source_query: Test query
+  source_query_embedding:
+  - 0.1
+  - 0.2
+  - 0.3
+  usage_count: 0
+- created_at: 2025-10-15 11:47:33.897897
+  last_used: null
+  memory_item:
+    content: Test content
+    description: Test description
+    title: Test Memory
+  source_query: Test query
+  source_query_embedding:
+  - 0.1
+  - 0.2
+  - 0.3
+  usage_count: 0
+- created_at: 2025-10-15 11:47:48.519989
+  last_used: null
+  memory_item:
+    content: Test content
+    description: Test description
+    title: Test Memory
+  source_query: Test query
+  source_query_embedding:
+  - 0.1
+  - 0.2
+  - 0.3
+  usage_count: 0
